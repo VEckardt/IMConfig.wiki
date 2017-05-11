@@ -9,11 +9,15 @@
 1. Create a new jsp file by copying an existing
 2. Tailor the jsp code for your needs
 3. Use the Java Session code to enhance to get more objects from Integrity
+4. Resgister your new report in ReportList.java
+5. Compile
+6. Deploy
+7. Test
 
-## Installation
+## Installation (Deploy)
 
-* Just copy the war to the IntegrityServerX.X\server\mks\deploy directory
-* In case of issues check the file server.log
+* Just copy the war to the "IntegrityServerX.X\server\mks\deploy" directory
+* In case of issues check the file "server.log"
 
 ## Good to know
 
