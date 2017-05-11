@@ -31,4 +31,4 @@ This solution set is a group of Reports and Tools helping Integrity Administrato
 
 ## Screenshot
 
-[[https://github.com/VEckardt/IMConfig/blob/master/img/IMConfig_Screenshot.PNG|alt=IMConfig-Screenshot]]
+[[https://github.com/VEckardt/IMConfig/blob/master/IMConfig_Screenshot.PNG|alt=IMConfigScreenshot]]
