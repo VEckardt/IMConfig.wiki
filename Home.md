@@ -13,6 +13,7 @@
 ## Installation
 
 * Just copy the war to the IntegrityServerX.X\server\mks\deploy directory
+* In case of issues check the file server.log
 
 ## Good to know
 
