@@ -28,3 +28,7 @@ This solution set is a group of Reports and Tools helping Integrity Administrato
 
 * The Layout is standartized, but can be tailored using the CSS.
 * Main program code sits in the Java Classes
+
+## Screenshot
+
+[[https://github.com/VEckardt/IMConfig/blob/master/img/IMConfig_Screenshot.PNG|alt=IMConfig-Screenshot]]
