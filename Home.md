@@ -9,7 +9,7 @@ This solution set is a group of Reports and Tools helping Integrity Administrato
 * Java, JSP, HTML, POI for Excel, Property File Reader, CSS
 
 ## How to Extend
-
+The development was done with NetBeans IDE:
 1. Create a new jsp file by copying an existing
 2. Tailor the jsp code for your needs
 3. Use the Java Session code to enhance to get more objects from Integrity
