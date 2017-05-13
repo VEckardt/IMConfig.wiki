@@ -12,8 +12,8 @@ This solution set is a group of Reports and Tools helping Integrity Administrato
 The development was done with NetBeans IDE:
 1. Create a new jsp file by copying an existing
 2. Tailor the jsp code for your needs
-3. Use the Java Session code to enhance to get more objects from Integrity
-4. Resgister your new report in ReportList.java
+3. If needed, enhance the IntegitySession.java to get more objects from Integrity
+4. Register your new report in ReportList.java
 5. Compile
 6. Deploy
 7. Test
